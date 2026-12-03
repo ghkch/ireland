@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drift &amp; Light — 아일랜드 여행 기록 &amp; 추천 가이드</title>
+  <meta name="description" content="아일랜드 더블린 여행 기록과 주요 추천 여행지 정보를 제공하는 여행 블로그입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 상단 네비게이션 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">D</span>
+        <span>Drift &amp; Light</span>
+      </a>
+      <nav aria-label="주 메뉴">
+        <ul class="nav-links">
+          <li><a href="#taste">여행 테마</a></li>
+          <li><a href="#story">더블린 기록</a></li>
+          <li><a href="#gallery">여행 갤러리</a></li>
+          <li><a href="#recommendations">추천 여행지</a></li>
+          <li><a href="#generator" class="nav-cta">여행지 검색</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. 랜딩 히어로 -->
+  <section id="top" class="hero">
+    <div class="hero-bg">
+      <img id="heroBgImg" src="assets/media/ireland_28.jpg" alt="트리니티 칼리지 롱룸 도서관" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-grid">
+      <div>
+        <h1>더블린의 기억에서 아일랜드의 빛</h1>
+        <p class="hero-lead">
+          아일랜드 더블린의 여행 기록과 주요 지역 정보를 정리한 여행 블로그입니다.
+        </p>
+
+        <!-- 랜딩 메인 입력창: 아일랜드 여행지 검색 -->
+        <form id="heroSearchForm" class="hero-search-box" aria-label="아일랜드 여행지 빠른 검색">
+          <label for="heroSearchInput" class="hero-search-label">
+            아일랜드 여행지를 입력하면 관련 정보와 현지 사진을 검색해 소개 페이지를 생성합니다
+          </label>
+          <div class="hero-search-row">
+            <input
+              id="heroSearchInput"
+              type="text"
+              placeholder="예: 딩글 반도, 아란 제도, 코네마라, 슬라이고, 뉴그레인지, 도니골..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit" class="btn btn-primary">블로그 만들기</button>
+          </div>
+          <div class="hero-chips">
+            <button type="button" class="chip" data-quick-place="딩글 반도">#딩글 반도</button>
+            <button type="button" class="chip" data-quick-place="아란 제도">#아란 제도</button>
+            <button type="button" class="chip" data-quick-place="코네마라">#코네마라</button>
+            <button type="button" class="chip" data-quick-place="슬라이고">#슬라이고(예이츠)</button>
+            <button type="button" class="chip" data-quick-place="뉴그레인지">#뉴그레인지</button>
+            <button type="button" class="chip" data-quick-place="글렌달록">#글렌달록</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- 우측 대표 추억 콜라주 -->
+      <div class="hero-collage" aria-label="대표 추억 사진">
+        <figure class="collage-card tall" data-memory-id="28">
+          <img src="assets/media/ireland_28.jpg" alt="트리니티 칼리지 롱룸" />
+          <figcaption class="collage-caption">트리니티 칼리지 롱룸 &amp; 가이아</figcaption>
+        </figure>
+        <figure class="collage-card" data-memory-id="48">
+          <img src="assets/media/ireland_48.jpg" alt="리피강 야경과 새뮤얼 베케트 다리" />
+          <figcaption class="collage-caption">리피강 야경 &amp; 범선</figcaption>
+        </figure>
+        <figure class="collage-card" data-memory-id="4">
+          <img src="assets/media/ireland_04.jpg" alt="크리스마스 불빛의 템플 바" />
+          <figcaption class="collage-caption">겨울 불빛의 템플 바</figcaption>
+        </figure>
+        <figure class="collage-card" data-memory-id="45">
+          <img src="assets/media/ireland_45.jpg" alt="아일랜드 최고령 펍 브레이즌 헤드" />
+          <figcaption class="collage-caption">1198년 설립 브레이즌 헤드</figcaption>
+        </figure>
+        <figure class="collage-card" data-memory-id="37">
+          <img src="assets/media/ireland_37.jpg" alt="킬메인엄 감옥 동관" />
+          <figcaption class="collage-caption">킬메인엄 감옥 동관</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 아일랜드 여행 테마 섹션 -->
+  <section id="taste" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Travel Themes</span>
+        <h2 class="section-title">아일랜드 여행의 네 가지 테마</h2>
+        <p class="section-desc">
+          역사 유적, 문학과 미술, 전통 펍 음악, 도심 산책 등 아일랜드 여행에서 주로 경험할 수 있는 핵심 테마를 정리했습니다.
+        </p>
+      </div>
+
+      <div class="taste-layout">
+        <article class="persona-card">
+          <div>
+            <span class="section-eyebrow">Overview</span>
+            <h3 id="personaTitle"></h3>
+            <p id="personaSummary"></p>
+          </div>
+          <div class="persona-tags">
+            <span>#중세석조건축</span>
+            <span>#근현대사유적</span>
+            <span>#도서관과미술관</span>
+            <span>#전통펍라이브</span>
+            <span>#도심산책</span>
+          </div>
+        </article>
+
+        <div id="traitList" class="trait-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 더블린 여행 기록 & 전통 펍 라이브 영상 -->
+  <section id="story" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Dublin Travel Notes</span>
+        <h2 class="section-title">더블린 주요 명소 기록</h2>
+        <p class="section-desc">
+          더블린의 성당, 대학 도서관, 박물관, 전통 펍과 강변 야경을 네 가지 주제로 나누어 소개합니다.
+        </p>
+      </div>
+
+      <div id="chaptersGrid" class="chapters-grid"></div>
+
+      <!-- 오도노휴스 라이브 세션 영상 하이라이트 -->
+      <div class="video-feature">
+        <div class="video-wrapper">
+          <video controls preload="metadata" poster="assets/media/ireland_41.jpg">
+            <source src="assets/media/ireland_video_01.mp4" type="video/mp4" />
+            브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+          </video>
+        </div>
+        <div class="video-info">
+          <span class="section-eyebrow">Live Trad Session · O'Donoghue's Pub</span>
+          <h3>더블린 전통 펍의 라이브 세션</h3>
+          <p>
+            기타, 틴 휘슬, 밴조, 아코디언, 피들이 어우러지는 아일랜드 전통 음악 연주 현장입니다.
+            별도의 무대 없이 객석 가까이에서 연주되는 세션은 더블린을 비롯한 아일랜드 전역의 오래된 펍에서 흔히 볼 수 있는 문화입니다.
+          </p>
+          <a href="#recommendations" class="btn btn-primary">추천 여행지 보기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 여행 포토 아카이브 -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Photo Archive</span>
+        <h2 class="section-title">더블린 여행 갤러리</h2>
+        <p class="section-desc">
+          카테고리별로 사진을 분류해 볼 수 있으며, 클릭하면 큰 화면과 설명을 확인할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="gallery-controls" role="tablist" aria-label="사진 카테고리 필터">
+        <button class="filter-btn active" data-filter="all">전체 보기</button>
+        <button class="filter-btn" data-filter="history">역사·성당·독립사</button>
+        <button class="filter-btn" data-filter="literature">문학·도서관·미술관</button>
+        <button class="filter-btn" data-filter="music">전통 펍·아일랜드 음악</button>
+        <button class="filter-btn" data-filter="urban">겨울 마켓·공원·야경</button>
+      </div>
+
+      <div id="galleryGrid" class="gallery-grid"></div>
+      <div class="gallery-more-wrap">
+        <button id="toggleAllPhotosBtn" class="btn btn-emerald" type="button">사진 더 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 아일랜드 추천 여행지 -->
+  <section id="recommendations" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Explore Ireland</span>
+        <h2 class="section-title">더블린 외 아일랜드 추천 여행지</h2>
+        <p class="section-desc">
+          더블린 외에 아일랜드 여행 시 함께 둘러보기 좋은 주요 도시와 자연 명소를 현지 사진과 함께 정리했습니다.
+        </p>
+      </div>
+
+      <div id="recGrid" class="rec-grid"></div>
+    </div>
+  </section>
+
+  <!-- 6. 실시간 웹 검색 기반 아일랜드 여행지 블로그 생성기 -->
+  <section id="generator" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Destination Search</span>
+        <h2 class="section-title">아일랜드 여행지 검색 및 소개 페이지 생성</h2>
+        <p class="section-desc">
+          아일랜드의 도시나 명소를 입력하면 Wikipedia와 Wikimedia Commons에서 관련 정보와 현지 사진을 검색해 소개 글을 생성합니다.
+        </p>
+      </div>
+
+      <div class="generator-panel">
+        <form id="generatorForm" class="gen-form">
+          <input
+            id="placeInput"
+            type="text"
+            placeholder="아일랜드 여행지 입력 (예: 딩글 반도, 아란 제도, 코네마라, 슬라이고, 워터퍼드, 호스...)"
+            required
+          />
+          <select id="focusSelect" aria-label="관심 테마 선택">
+            <option value="balanced">종합 여행 정보</option>
+            <option value="history">역사·성채·유적 중심</option>
+            <option value="music">전통 음악·로컬 펍 중심</option>
+            <option value="atmosphere">자연·해안·산책 중심</option>
+          </select>
+          <button type="submit" id="genSubmitBtn" class="btn btn-primary">웹 검색 &amp; 블로그 생성</button>
+        </form>
+
+        <div class="hero-chips" aria-label="추천 입력어">
+          <button type="button" class="chip" data-quick-place="딩글 반도">딩글 반도</button>
+          <button type="button" class="chip" data-quick-place="아란 제도">아란 제도</button>
+          <button type="button" class="chip" data-quick-place="코네마라">코네마라</button>
+          <button type="button" class="chip" data-quick-place="카일모어">카일모어 수도원</button>
+          <button type="button" class="chip" data-quick-place="뉴그레인지">뉴그레인지</button>
+          <button type="button" class="chip" data-quick-place="슬라이고">슬라이고</button>
+          <button type="button" class="chip" data-quick-place="도니골">도니골</button>
+          <button type="button" class="chip" data-quick-place="글렌달록">글렌달록</button>
+          <button type="button" class="chip" data-quick-place="킨세일">킨세일</button>
+          <button type="button" class="chip" data-quick-place="리머릭">리머릭</button>
+        </div>
+
+        <div id="genStatus" class="gen-status" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- 동적으로 생성된 여행지 블로그 출력 컨테이너 -->
+      <div id="generatedPostContainer"></div>
+
+      <!-- 저장한 여행지 목록 -->
+      <div id="savedPostsSection" class="saved-section" style="display: none;">
+        <h4>저장된 아일랜드 여행지 목록</h4>
+        <div id="savedPostsList" class="saved-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Drift &amp; Light</strong> — 아일랜드 여행 기록 &amp; 추천 가이드
+      </div>
+      <div>
+        HTML5 · CSS3 · Vanilla JS | 추천지 이미지 출처: Wikimedia Commons &amp; Wikipedia API
+      </div>
+    </div>
+  </footer>
+
+  <!-- 사진 라이트박스 모달 -->
+  <div id="lightboxModal" class="modal" role="dialog" aria-modal="true" aria-label="사진 상세 보기">
+    <div class="modal-box lightbox-box">
+      <button id="closeLightboxBtn" class="modal-close" type="button" aria-label="닫기">&times;</button>
+      <div class="lightbox-img-wrap">
+        <button id="lbPrevBtn" class="lb-nav lb-prev" type="button" aria-label="이전 사진">&#8249;</button>
+        <img id="lbImage" src="" alt="" />
+        <button id="lbNextBtn" class="lb-nav lb-next" type="button" aria-label="다음 사진">&#8250;</button>
+      </div>
+      <div class="lightbox-caption">
+        <span id="lbLocation" class="section-eyebrow"></span>
+        <h4 id="lbTitle"></h4>
+        <p id="lbCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 추천지 상세 블로그 모달 -->
+  <div id="recModal" class="modal" role="dialog" aria-modal="true" aria-label="추천 여행지 상세 블로그">
+    <div class="modal-box">
+      <button id="closeRecModalBtn" class="modal-close" type="button" aria-label="닫기">&times;</button>
+      <div id="recModalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/web-search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
